@@ -33,7 +33,7 @@ dev = [
     "pytest-timeout>=2.4.0",
     "ruff>=0.17.6",
     "mypy>=2.4.1",
-    "playwright>=1.44",
+    "playwright>=1.65.3",
     "pytest-playwright>=0.10.0",
 ]
 
