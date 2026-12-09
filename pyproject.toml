@@ -11,8 +11,8 @@ dependencies = [
     "flask>=3.1.3",
     # httpx[http2] pulls in the h2 package: infocon.org's front-end resets
     # plain HTTP/1.1 connections and requires HTTP/2 (negotiated via ALPN).
-    "httpx[http2]>=0.28.1",
-    "platformdirs>=4.14.8",
+    "httpx[http2]>=0.29.0",
+    "platformdirs>=4.14.9",
     # libtorrent is installed via brew (libtorrent-rasterbar) and accessed
     # through --system-site-packages in the venv. It is not on PyPI for 3.14.
 ]
@@ -33,7 +33,7 @@ dev = [
     "pytest-timeout>=2.4.0",
     "ruff>=0.17.6",
     "mypy>=2.4.1",
-    "playwright>=1.44",
+    "playwright>=1.65.3",
     "pytest-playwright>=0.10.0",
 ]
 
